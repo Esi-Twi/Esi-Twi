@@ -1,18 +1,11 @@
+<h1 align="center">Hi 👋, I'm Esi Twi Tawiah</h1>
+<h3 align="center">A software engineer with interest in machine learning and computational neuroscience.</h3>
 
-<h1 align="center">Hi 👋, I'm Your Esi Twi Tawiah</h1>
+- 🔭 I’m currently working on **Fashion AI**
 
-<h3 align="center">
-  Computer Science & Mathematics Student | Software Engineer | ML Enthusiast
-</h3>
+- 🌱 I’m currently learning **machine learning, computational neuroscience.**
 
-<p align="center">
-  Building software, exploring mathematics and learning how to
-  solve real-world problems with technology.
-</p>
-
----
-
-### 👩🏽‍💻 About Me
+  ### 👩🏽‍💻 About Me
 
 - 🎓 Computer Science and Mathematics student.
 - 💻 Interested in Software Engineering and Machine Learning.
@@ -21,31 +14,6 @@
 - 🔭 Working on projects that combine software engineering and problem-solving.
 - 🎯 Goal: Become a Software/ML Engineer and contribute to impactful technology.
 
-### 🛠️ Tech Stack
-
-**Languages**
-
-Python | JavaScript | TypeScript | Java | SQL
-
-**Frontend**
-
-React | React Native | HTML | CSS | Tailwind CSS
-
-**Backend**
-
-Node.js | Express.js | FastAPI | Spring Boot
-
-**Databases**
-
-PostgreSQL | MySQL | MongoDB
-
-**Data Science & Machine Learning**
-
-NumPy | Pandas | Scikit-learn | TensorFlow
-
-**Tools**
-
-Git | GitHub | Docker | Postman
 
 ### 🚀 Featured Projects
 
@@ -53,22 +21,10 @@ Git | GitHub | Docker | Postman
 - **SmartStock** – An SME inventory and finance application.
 - **Dunon Pharmacy Management System** – A pharmacy management system.
 
-
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Esi-Twii&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Esi-Twi&layout=compact&theme=transparent)
-
-### 🤝 Connect With Me
-
-
-<h1 align="center">Hi 👋, I'm Esi Twi Tawiah</h1>
-<h3 align="center">A software engineer with interest in machine learning and computational neuroscience.</h3>
-
-- 🔭 I’m currently working on **Fashion AI**
-
-- 🌱 I’m currently learning **machine learning, computational neuroscience.**
+<p align="center">
+  Building software, exploring mathematics and learning how to
+  solve real-world problems with technology.
+</p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
